@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openfour-sealed-launch"
+version = "0.1.0"
+description = "Privacy-preserving sealed-commitment fair memecoin launch simulator, selective-disclosure gate, and Merkle/Ed25519 verifier for BNB Chain & Four.meme (OpenFour)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+  "PyNaCl>=1.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+openfour-sealed-launch = "openfour_sealed_launch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

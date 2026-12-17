@@ -1,0 +1,352 @@
+{
+  "settlement_body": {
+    "schema": "openfour.sealed-launch.receipt.v1",
+    "simulation_mode": "SIMULATED_LAUNCH_WITH_SYNTHETIC_ASSETS",
+    "launch_id": "openfour-pepe-bnb-sim-001",
+    "token_symbol": "CFROG",
+    "start_block": 139872330,
+    "commit_end_block": 139872430,
+    "reveal_end_block": 139872480,
+    "total_commitments": 6,
+    "total_revealed": 6,
+    "unrevealed_count": 0,
+    "uniform_clearing_price_wei": "140000000000",
+    "max_tokens_per_wallet": 20000000,
+    "total_allocated_tokens": 97857142,
+    "total_raised_bnb_wei": "13699999880000000000",
+    "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf",
+    "bsc_anchor": {
+      "anchor_mode": "LIVE_BSC_READONLY_ANCHOR",
+      "simulated": false,
+      "network": "bsc-mainnet",
+      "rpc_url": "https://bsc-dataseed.binance.org",
+      "chain_id": 56,
+      "chain_id_hex": "0x38",
+      "block_number": 139872330,
+      "block_hash": "0x7dc7ebe83dba0c0c992387aef939e7f0f74bad03b961c10cec85b476f212fc85",
+      "block_timestamp": 1797510090,
+      "gas_price_wei": 50000000,
+      "fetched_utc": "2026-12-17T12:21:29Z"
+    },
+    "auditor_pubkey_hex": "3cb041984a7b3e84f33b94fe5bc022242e18eb787c5c3af0accd0e361e8e477a",
+    "issuer_pubkey_hex": "b5c244ef86e96c8df73669f5678e67cf8ec3934a3931af2a6425a85fdad42c49"
+  },
+  "manifest_sha256": "75718feb1efd47aea0f9f1443e743c659fc18672be0b7049ee2ff5027a18ff5f",
+  "summary_tag_sha256": "7cc70e5e4ece7c5cc4925e9851ae34387af663003fee306542d5114ae99fec1c",
+  "auditor_signature_hex": "537346d5ddb1305d5709c07ff1a0c239cf1d6e7488c41197e408c55a5ca2ebc724a34ef120e5a6092fc81f8df6d3e3e20949d656730da10afaa2b2d347780c03",
+  "public_commitments": [
+    {
+      "commitment_hash": "16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59",
+      "bidder_ephemeral": "ephem_0x22b2",
+      "nullifier": "6fc8b9463988d50a9cb7cff66ac1fc87c3bc3d5d94b03df8f49ee2cc612ad6bf",
+      "commit_block": 139872372,
+      "tier": "OG_PASS"
+    },
+    {
+      "commitment_hash": "24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f",
+      "bidder_ephemeral": "ephem_0x55e5",
+      "nullifier": "e338b74a33623115eab35b9e5d06a0e1ab11584447cfa2e47086000968eb388b",
+      "commit_block": 139872331,
+      "tier": "PUBLIC_TIER"
+    },
+    {
+      "commitment_hash": "25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499",
+      "bidder_ephemeral": "ephem_0x33c3",
+      "nullifier": "61959826d085359640554def82617015b8fa41632383588262c24212427d282f",
+      "commit_block": 139872348,
+      "tier": "MEME_CLUB"
+    },
+    {
+      "commitment_hash": "384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d",
+      "bidder_ephemeral": "ephem_0x11a1",
+      "nullifier": "ca1fd7175bc274f01eb1efb9beda44442cf74282564177f13f6d05eb3741134b",
+      "commit_block": 139872335,
+      "tier": "OG_PASS"
+    },
+    {
+      "commitment_hash": "8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573",
+      "bidder_ephemeral": "ephem_0x66f6",
+      "nullifier": "e32c5a0d934f0d49c015a42154d5c1e1dcea38f1d3ade2f2a699e180ddd14b0c",
+      "commit_block": 139872332,
+      "tier": "PUBLIC_TIER"
+    },
+    {
+      "commitment_hash": "a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5",
+      "bidder_ephemeral": "ephem_0x44d4",
+      "nullifier": "f748b7bff4ffe3c103ab0888f5443320c37dd6eeac7b3fd06f7a2c5a4a81bb6d",
+      "commit_block": 139872407,
+      "tier": "MEME_CLUB"
+    }
+  ],
+  "revealed_bids": [
+    {
+      "commitment_hash": "16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59",
+      "bidder_ephemeral": "ephem_0x22b2",
+      "nullifier": "6fc8b9463988d50a9cb7cff66ac1fc87c3bc3d5d94b03df8f49ee2cc612ad6bf",
+      "amount_bnb_wei": "5000000000000000000",
+      "max_price_wei": "180000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60002",
+      "commit_block": 139872372,
+      "tier": "OG_PASS"
+    },
+    {
+      "commitment_hash": "24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f",
+      "bidder_ephemeral": "ephem_0x55e5",
+      "nullifier": "e338b74a33623115eab35b9e5d06a0e1ab11584447cfa2e47086000968eb388b",
+      "amount_bnb_wei": "6000000000000000000",
+      "max_price_wei": "140000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60005",
+      "commit_block": 139872331,
+      "tier": "PUBLIC_TIER"
+    },
+    {
+      "commitment_hash": "25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499",
+      "bidder_ephemeral": "ephem_0x33c3",
+      "nullifier": "61959826d085359640554def82617015b8fa41632383588262c24212427d282f",
+      "amount_bnb_wei": "2500000000000000000",
+      "max_price_wei": "140000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60003",
+      "commit_block": 139872348,
+      "tier": "MEME_CLUB"
+    },
+    {
+      "commitment_hash": "384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d",
+      "bidder_ephemeral": "ephem_0x11a1",
+      "nullifier": "ca1fd7175bc274f01eb1efb9beda44442cf74282564177f13f6d05eb3741134b",
+      "amount_bnb_wei": "3000000000000000000",
+      "max_price_wei": "150000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60001",
+      "commit_block": 139872335,
+      "tier": "OG_PASS"
+    },
+    {
+      "commitment_hash": "8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573",
+      "bidder_ephemeral": "ephem_0x66f6",
+      "nullifier": "e32c5a0d934f0d49c015a42154d5c1e1dcea38f1d3ade2f2a699e180ddd14b0c",
+      "amount_bnb_wei": "1500000000000000000",
+      "max_price_wei": "90000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60006",
+      "commit_block": 139872332,
+      "tier": "PUBLIC_TIER"
+    },
+    {
+      "commitment_hash": "a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5",
+      "bidder_ephemeral": "ephem_0x44d4",
+      "nullifier": "f748b7bff4ffe3c103ab0888f5443320c37dd6eeac7b3fd06f7a2c5a4a81bb6d",
+      "amount_bnb_wei": "4000000000000000000",
+      "max_price_wei": "160000000000",
+      "salt_hex": "salt_a1b2c3d4e5f60004",
+      "commit_block": 139872407,
+      "tier": "MEME_CLUB"
+    }
+  ],
+  "allocations": [
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x22b2",
+        "nullifier": "6fc8b9463988d50a9cb7cff66ac1fc87c3bc3d5d94b03df8f49ee2cc612ad6bf",
+        "commitment_hash": "16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59",
+        "tier": "OG_PASS",
+        "allocated_tokens": 20000000,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 2800000000000000000,
+        "refund_bnb_wei": 2200000000000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "right",
+          "hash": "6e46df120a9514feaa441a071bd3b0b6d42ea1b6d7fb701405ee101d80747c2f"
+        },
+        {
+          "position": "right",
+          "hash": "a48cf1814245dbea1b0e109030058922893f2089cc4b74c1b061ab7c97c07352"
+        },
+        {
+          "position": "right",
+          "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"
+        }
+      ]
+    },
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x55e5",
+        "nullifier": "e338b74a33623115eab35b9e5d06a0e1ab11584447cfa2e47086000968eb388b",
+        "commitment_hash": "24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f",
+        "tier": "PUBLIC_TIER",
+        "allocated_tokens": 20000000,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 2800000000000000000,
+        "refund_bnb_wei": 3200000000000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "left",
+          "hash": "2c06d8595e43ff6582813c308ceed6041eef354b140cfd7563ed7049ecbd1f41"
+        },
+        {
+          "position": "right",
+          "hash": "a48cf1814245dbea1b0e109030058922893f2089cc4b74c1b061ab7c97c07352"
+        },
+        {
+          "position": "right",
+          "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"
+        }
+      ]
+    },
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x33c3",
+        "nullifier": "61959826d085359640554def82617015b8fa41632383588262c24212427d282f",
+        "commitment_hash": "25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499",
+        "tier": "MEME_CLUB",
+        "allocated_tokens": 17857142,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 2499999880000000000,
+        "refund_bnb_wei": 120000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "right",
+          "hash": "1435261d5ac895586a65b1b3d022dd919fae9ab830a427d14637358766049b19"
+        },
+        {
+          "position": "left",
+          "hash": "092e92fbb2461c3a39f5e35ad26d1fe975d87cd35759c9ad2eb260e43b3a9668"
+        },
+        {
+          "position": "right",
+          "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"
+        }
+      ]
+    },
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x11a1",
+        "nullifier": "ca1fd7175bc274f01eb1efb9beda44442cf74282564177f13f6d05eb3741134b",
+        "commitment_hash": "384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d",
+        "tier": "OG_PASS",
+        "allocated_tokens": 20000000,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 2800000000000000000,
+        "refund_bnb_wei": 200000000000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "left",
+          "hash": "f171b735c8455ef0ea8abbdde78ac5f6f0d57923f748da5db1d01e6aa28214e9"
+        },
+        {
+          "position": "left",
+          "hash": "092e92fbb2461c3a39f5e35ad26d1fe975d87cd35759c9ad2eb260e43b3a9668"
+        },
+        {
+          "position": "right",
+          "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"
+        }
+      ]
+    },
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x66f6",
+        "nullifier": "e32c5a0d934f0d49c015a42154d5c1e1dcea38f1d3ade2f2a699e180ddd14b0c",
+        "commitment_hash": "8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573",
+        "tier": "PUBLIC_TIER",
+        "allocated_tokens": 0,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 0,
+        "refund_bnb_wei": 1500000000000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "right",
+          "hash": "2c4d991bb214f198284d6b2c9ac5a4920e79951264d8850ddf63bb4a19e01e58"
+        },
+        {
+          "position": "right",
+          "hash": "c4aa34bfccb33c5ca54f9145b25b6b5a643a084e8710fd826c641a57f990360e"
+        },
+        {
+          "position": "left",
+          "hash": "62def9a604e128a16fd05cf3c01b7a0beebbf8cba25e5143974224e65fa86ed8"
+        }
+      ]
+    },
+    {
+      "leaf": {
+        "bidder_ephemeral": "ephem_0x44d4",
+        "nullifier": "f748b7bff4ffe3c103ab0888f5443320c37dd6eeac7b3fd06f7a2c5a4a81bb6d",
+        "commitment_hash": "a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5",
+        "tier": "MEME_CLUB",
+        "allocated_tokens": 20000000,
+        "clearing_price_wei": 140000000000,
+        "paid_bnb_wei": 2800000000000000000,
+        "refund_bnb_wei": 1200000000000000000
+      },
+      "merkle_proof": [
+        {
+          "position": "left",
+          "hash": "e689a94ed97096923e8b6a882d67a2468a594fd851665b2b8fe6dbc3d7bb4838"
+        },
+        {
+          "position": "right",
+          "hash": "c4aa34bfccb33c5ca54f9145b25b6b5a643a084e8710fd826c641a57f990360e"
+        },
+        {
+          "position": "left",
+          "hash": "62def9a604e128a16fd05cf3c01b7a0beebbf8cba25e5143974224e65fa86ed8"
+        }
+      ]
+    }
+  ],
+  "openfour_manifest": {
+    "schema": "openfour.sealed-launch.manifest.v1",
+    "partner_ecosystem": "Four.meme / OpenFour Hub & Boost (BNB Smart Chain)",
+    "simulation_notice": "SIMULATED LAUNCH ENGINE WITH SYNTHETIC ASSETS: Bid commit-reveal, clearing, and Merkle proofs run deterministically off-chain without mainnet token purchases; optional BSC block anchor is read-only.",
+    "components": {
+      "commit_reveal_clearing": "SIMULATED_OFFCHAIN_CRYPTO_ENGINE",
+      "selective_disclosure_gate": "SIMULATED_ED25519_BLIND_NULLIFIER",
+      "bsc_block_anchor": "LIVE_BSC_READONLY_ANCHOR"
+    },
+    "launch_config": {
+      "launch_id": "openfour-pepe-bnb-sim-001",
+      "token_name": "CipherFrog BNB (Simulated)",
+      "token_symbol": "CFROG",
+      "total_supply_tokens": 1000000000,
+      "launch_supply_tokens": 100000000,
+      "reserve_price_wei_per_token": 100000000000,
+      "max_wallet_bps": 2000,
+      "commit_window_blocks": 100,
+      "reveal_window_blocks": 50,
+      "token_gated": true,
+      "graduation_target_bnb_wei": 24000000000000000000,
+      "router_target": "OpenFour Boost (Simulated Anti-Sniper Hook)"
+    },
+    "privacy_model": {
+      "private_during_commit": [
+        "bid_amount_bnb_wei",
+        "max_price_wei_per_token",
+        "bidder_main_wallet_identity"
+      ],
+      "public_after_reveal": [
+        "commitment_hashes",
+        "nullifiers (unlinkable to main wallet)",
+        "uniform_clearing_price_wei_per_token",
+        "merkle_root_of_allocations"
+      ],
+      "verifiable_by_anyone": [
+        "sha256_commit_reveal_binding",
+        "order_invariant_uniform_clearing_math",
+        "per_participant_merkle_inclusion_proof",
+        "ed25519_auditor_attestation"
+      ]
+    },
+    "settlement_anchor": {
+      "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf",
+      "auditor_pubkey_hex": "3cb041984a7b3e84f33b94fe5bc022242e18eb787c5c3af0accd0e361e8e477a",
+      "bsc_network": "bsc-mainnet",
+      "bsc_chain_id": 56,
+      "bsc_block_number": 139872330,
+      "bsc_block_hash": "0x7dc7ebe83dba0c0c992387aef939e7f0f74bad03b961c10cec85b476f212fc85"
+    }
+  }
+}

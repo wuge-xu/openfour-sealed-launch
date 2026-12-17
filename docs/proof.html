@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:," />
+  <title>OpenFour Sealed Launch — Cryptographic Audit Receipt</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0b0f14; color: #e6edf3; padding: 28px 20px; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    a { color: #f0b90b; }
+    table { width: 100%; border-collapse: collapse; background: #121922; border: 1px solid #233042; margin: 16px 0 28px; font-size: 0.85rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid #233042; text-align: left; word-break: break-all; }
+    th { background: #161f2b; color: #8b9bb0; }
+    pre { background: #121922; border: 1px solid #233042; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 0.82rem; }
+    code { background: #182230; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="index.html">← Back to Interactive Simulator &amp; Verifier</a></p>
+  <h1>Cryptographic Settlement &amp; Public Commit Log Proof</h1>
+  <p>Notice that the <strong>Public Commit Log</strong> below contains <strong>zero</strong> bid amounts, <strong>zero</strong> max prices, and <strong>zero</strong> main wallet addresses—only salted SHA-256 commitments, unlinkable nullifiers, and ephemeral keys.</p>
+  <table>
+    <thead><tr><th>Commit Block</th><th>Ephemeral Bidder</th><th>Unlinkable Nullifier</th><th>Sealed Commitment (SHA-256)</th><th>Tier</th></tr></thead>
+    <tbody><tr><td>139872372</td><td><code>ephem_0x22b2</code></td><td><code>6fc8b9463988d50a9cb7cff66ac1fc87c3bc3d5d94b03df8f49ee2cc612ad6bf</code></td><td><code>16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59</code></td><td>OG_PASS</td></tr>
+<tr><td>139872331</td><td><code>ephem_0x55e5</code></td><td><code>e338b74a33623115eab35b9e5d06a0e1ab11584447cfa2e47086000968eb388b</code></td><td><code>24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f</code></td><td>PUBLIC_TIER</td></tr>
+<tr><td>139872348</td><td><code>ephem_0x33c3</code></td><td><code>61959826d085359640554def82617015b8fa41632383588262c24212427d282f</code></td><td><code>25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499</code></td><td>MEME_CLUB</td></tr>
+<tr><td>139872335</td><td><code>ephem_0x11a1</code></td><td><code>ca1fd7175bc274f01eb1efb9beda44442cf74282564177f13f6d05eb3741134b</code></td><td><code>384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d</code></td><td>OG_PASS</td></tr>
+<tr><td>139872332</td><td><code>ephem_0x66f6</code></td><td><code>e32c5a0d934f0d49c015a42154d5c1e1dcea38f1d3ade2f2a699e180ddd14b0c</code></td><td><code>8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573</code></td><td>PUBLIC_TIER</td></tr>
+<tr><td>139872407</td><td><code>ephem_0x44d4</code></td><td><code>f748b7bff4ffe3c103ab0888f5443320c37dd6eeac7b3fd06f7a2c5a4a81bb6d</code></td><td><code>a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5</code></td><td>MEME_CLUB</td></tr></tbody>
+  </table>
+  <h2>Verification Summary</h2>
+  <pre>{
+  &quot;passed&quot;: true,
+  &quot;signature_valid&quot;: true,
+  &quot;revealed_commitments_verified&quot;: 6,
+  &quot;merkle_proofs_verified&quot;: 6,
+  &quot;violations&quot;: []
+}</pre>
+  <h2>Signed Settlement Manifest &amp; Ed25519 Signature</h2>
+  <p><strong>Manifest SHA-256:</strong> <code>75718feb1efd47aea0f9f1443e743c659fc18672be0b7049ee2ff5027a18ff5f</code></p>
+  <p><strong>Ed25519 Signature:</strong> <code>537346d5ddb1305d5709c07ff1a0c239cf1d6e7488c41197e408c55a5ca2ebc724a34ef120e5a6092fc81f8df6d3e3e20949d656730da10afaa2b2d347780c03</code></p>
+  <pre>{
+  &quot;schema&quot;: &quot;openfour.sealed-launch.receipt.v1&quot;,
+  &quot;simulation_mode&quot;: &quot;SIMULATED_LAUNCH_WITH_SYNTHETIC_ASSETS&quot;,
+  &quot;launch_id&quot;: &quot;openfour-pepe-bnb-sim-001&quot;,
+  &quot;token_symbol&quot;: &quot;CFROG&quot;,
+  &quot;start_block&quot;: 139872330,
+  &quot;commit_end_block&quot;: 139872430,
+  &quot;reveal_end_block&quot;: 139872480,
+  &quot;total_commitments&quot;: 6,
+  &quot;total_revealed&quot;: 6,
+  &quot;unrevealed_count&quot;: 0,
+  &quot;uniform_clearing_price_wei&quot;: &quot;140000000000&quot;,
+  &quot;max_tokens_per_wallet&quot;: 20000000,
+  &quot;total_allocated_tokens&quot;: 97857142,
+  &quot;total_raised_bnb_wei&quot;: &quot;13699999880000000000&quot;,
+  &quot;merkle_root&quot;: &quot;401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf&quot;,
+  &quot;bsc_anchor&quot;: {
+    &quot;anchor_mode&quot;: &quot;LIVE_BSC_READONLY_ANCHOR&quot;,
+    &quot;simulated&quot;: false,
+    &quot;network&quot;: &quot;bsc-mainnet&quot;,
+    &quot;rpc_url&quot;: &quot;https://bsc-dataseed.binance.org&quot;,
+    &quot;chain_id&quot;: 56,
+    &quot;chain_id_hex&quot;: &quot;0x38&quot;,
+    &quot;block_number&quot;: 139872330,
+    &quot;block_hash&quot;: &quot;0x7dc7ebe83dba0c0c992387aef939e7f0f74bad03b961c10cec85b476f212fc85&quot;,
+    &quot;block_timestamp&quot;: 1797510090,
+    &quot;gas_price_wei&quot;: 50000000,
+    &quot;fetched_utc&quot;: &quot;2026-12-17T12:21:29Z&quot;
+  },
+  &quot;auditor_pubkey_hex&quot;: &quot;3cb041984a7b3e84f33b94fe5bc022242e18eb787c5c3af0accd0e361e8e477a&quot;,
+  &quot;issuer_pubkey_hex&quot;: &quot;b5c244ef86e96c8df73669f5678e67cf8ec3934a3931af2a6425a85fdad42c49&quot;
+}</pre>
+</div>
+</body>
+</html>

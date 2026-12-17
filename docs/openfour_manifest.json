@@ -1,0 +1,51 @@
+{
+  "schema": "openfour.sealed-launch.manifest.v1",
+  "partner_ecosystem": "Four.meme / OpenFour Hub & Boost (BNB Smart Chain)",
+  "simulation_notice": "SIMULATED LAUNCH ENGINE WITH SYNTHETIC ASSETS: Bid commit-reveal, clearing, and Merkle proofs run deterministically off-chain without mainnet token purchases; optional BSC block anchor is read-only.",
+  "components": {
+    "commit_reveal_clearing": "SIMULATED_OFFCHAIN_CRYPTO_ENGINE",
+    "selective_disclosure_gate": "SIMULATED_ED25519_BLIND_NULLIFIER",
+    "bsc_block_anchor": "LIVE_BSC_READONLY_ANCHOR"
+  },
+  "launch_config": {
+    "launch_id": "openfour-pepe-bnb-sim-001",
+    "token_name": "CipherFrog BNB (Simulated)",
+    "token_symbol": "CFROG",
+    "total_supply_tokens": 1000000000,
+    "launch_supply_tokens": 100000000,
+    "reserve_price_wei_per_token": 100000000000,
+    "max_wallet_bps": 2000,
+    "commit_window_blocks": 100,
+    "reveal_window_blocks": 50,
+    "token_gated": true,
+    "graduation_target_bnb_wei": 24000000000000000000,
+    "router_target": "OpenFour Boost (Simulated Anti-Sniper Hook)"
+  },
+  "privacy_model": {
+    "private_during_commit": [
+      "bid_amount_bnb_wei",
+      "max_price_wei_per_token",
+      "bidder_main_wallet_identity"
+    ],
+    "public_after_reveal": [
+      "commitment_hashes",
+      "nullifiers (unlinkable to main wallet)",
+      "uniform_clearing_price_wei_per_token",
+      "merkle_root_of_allocations"
+    ],
+    "verifiable_by_anyone": [
+      "sha256_commit_reveal_binding",
+      "order_invariant_uniform_clearing_math",
+      "per_participant_merkle_inclusion_proof",
+      "ed25519_auditor_attestation"
+    ]
+  },
+  "settlement_anchor": {
+    "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf",
+    "auditor_pubkey_hex": "3cb041984a7b3e84f33b94fe5bc022242e18eb787c5c3af0accd0e361e8e477a",
+    "bsc_network": "bsc-mainnet",
+    "bsc_chain_id": 56,
+    "bsc_block_number": 139872330,
+    "bsc_block_hash": "0x7dc7ebe83dba0c0c992387aef939e7f0f74bad03b961c10cec85b476f212fc85"
+  }
+}

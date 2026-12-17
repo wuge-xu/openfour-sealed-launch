@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>OpenFour Sealed Launch — Private Moves, Public Memes (BNB Chain)</title>
+  <style>
+    :root {
+      --bg: #0b0f14; --card: #121922; --border: #233042; --text: #e6edf3;
+      --muted: #8b9bb0; --accent: #f0b90b; --ok: #2ea043; --bad: #f85149; --code: #182230;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 24px; }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; }
+    .sub { color: var(--muted); font-size: 0.95rem; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; }
+    .badge { padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; border: 1px solid var(--border); background: var(--card); }
+    .badge.ok { border-color: var(--ok); color: #7ee787; }
+    .badge.bad { border-color: var(--bad); color: #ffa198; }
+    .badge.sim { border-color: var(--accent); color: var(--accent); }
+    .notice { background: rgba(240, 185, 11, 0.09); border: 1px solid rgba(240, 185, 11, 0.45); border-radius: 10px; padding: 14px 16px; margin-bottom: 22px; font-size: 0.92rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .k { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .v { font-size: 1.25rem; font-weight: 700; margin-top: 4px; word-break: break-all; }
+    h2 { font-size: 1.2rem; margin: 28px 0 12px; color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 0.9rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #161f2b; color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; }
+    code { background: var(--code); padding: 2px 6px; border-radius: 5px; font-size: 0.84em; }
+    .pill { background: #1b2838; color: #9ecbff; padding: 3px 8px; border-radius: 6px; font-size: 0.78rem; }
+    .btn-sm { background: var(--accent); color: #111; border: none; padding: 6px 10px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 0.8rem; }
+    .btn-sm:hover { filter: brightness(1.08); }
+    .verifier { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-top: 16px; }
+    pre { background: #080c10; border: 1px solid var(--border); border-radius: 8px; padding: 12px; overflow-x: auto; font-size: 0.82rem; }
+    a { color: var(--accent); }
+    .three-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    ul { margin: 8px 0 0; padding-left: 18px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>OpenFour Sealed Launch</h1>
+      <div class="sub">BNB Privacy Hackathon — Four.meme Track ($5,000) · Sealed-Commitment Fair Meme Launch &amp; Merkle Verifier</div>
+    </div>
+    <div class="badges">
+      <span class="badge ok">ED25519 + MERKLE VERIFIED</span>
+      <span class="badge sim">SIMULATED LAUNCH + LIVE_BSC_READONLY_ANCHOR</span>
+    </div>
+  </header>
+
+  <div class="notice">
+    <strong>Transparency &amp; Simulation Disclosure:</strong>
+    SIMULATED LAUNCH ENGINE WITH SYNTHETIC ASSETS: Bid commit-reveal, clearing, and Merkle proofs run deterministically off-chain without mainnet token purchases; optional BSC block anchor is read-only.
+    <br/>Nav: <a href="index.html">Interactive Simulator &amp; Verifier</a> · <a href="proof.html">Full Signed Receipt &amp; Commitments</a> · <a href="live_simulation_receipt.json">Raw Receipt JSON</a> · <a href="openfour_manifest.json">OpenFour Manifest JSON</a> · <a href="demo/openfour-sealed-launch-demo.mp4">Demo Video (MP4)</a>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="k">Launch ID &amp; Symbol</div><div class="v">openfour-pepe-bnb-sim-001 (CFROG)</div></div>
+    <div class="card"><div class="k">Uniform Clearing Price</div><div class="v">140.0 Gwei / token</div></div>
+    <div class="card"><div class="k">Simulated BNB Raised</div><div class="v">13.7000 BNB (synth)</div></div>
+    <div class="card"><div class="k">Total Allocated Tokens</div><div class="v">97,857,142</div></div>
+    <div class="card"><div class="k">BSC Anchor Block</div><div class="v">#139872330 (chainId 56)</div></div>
+    <div class="card"><div class="k">Merkle Root</div><div class="v" style="font-size:0.85rem;"><code>401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf</code></div></div>
+  </div>
+
+  <h2>1. Privacy &amp; Threat Model (30% Rubric Core)</h2>
+  <div class="three-col">
+    <div class="card">
+      <div class="k">Private During Commit Window</div>
+      <ul>
+        <li><code>amount_bnb_wei</code> &amp; <code>max_price_wei</code> hidden behind salted SHA-256 commitment</li>
+        <li>Bidder main wallet never touches public commit log (ephemeral key + blind nullifier only)</li>
+        <li>Prevents mempool sniping, front-running, and KOL wallet doxxing</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">Public After Reveal Window</div>
+      <ul>
+        <li>Salted commitment hashes &amp; unlinkable per-launch nullifiers</li>
+        <li>Arrival-order-invariant uniform clearing price</li>
+        <li>Total allocated tokens &amp; binary SHA-256 Merkle root</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">Verifiable By Anyone</div>
+      <ul>
+        <li>SHA-256 commit-reveal preimage binding</li>
+        <li>Max-wallet BPS anti-whale cap (20.0%)</li>
+        <li>Per-participant Merkle inclusion proof + Ed25519 auditor signature</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>2. Anti-Sniper Order-Invariant Allocations (Simulated Synthetic Bids)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Ephemeral Bidder</th><th>Tier</th><th>Commitment</th><th>Bid Cap (BNB)</th><th>Max Price</th><th>Allocated Tokens</th><th>Paid (BNB)</th><th>Refund (BNB)</th><th>Audit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+              <td><code>ephem_0x22b2</code></td>
+              <td><span class="pill">OG_PASS</span></td>
+              <td><code>16b601fe9a6bf5…</code></td>
+              <td>5.00 BNB</td>
+              <td>180.0 Gwei</td>
+              <td><strong>20,000,000</strong></td>
+              <td>2.8000 BNB</td>
+              <td>2.2000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59')">Verify Proof</button></td>
+            </tr><tr>
+              <td><code>ephem_0x55e5</code></td>
+              <td><span class="pill">PUBLIC_TIER</span></td>
+              <td><code>24bfed75a4097c…</code></td>
+              <td>6.00 BNB</td>
+              <td>140.0 Gwei</td>
+              <td><strong>20,000,000</strong></td>
+              <td>2.8000 BNB</td>
+              <td>3.2000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f')">Verify Proof</button></td>
+            </tr><tr>
+              <td><code>ephem_0x33c3</code></td>
+              <td><span class="pill">MEME_CLUB</span></td>
+              <td><code>25ac3a6229dabb…</code></td>
+              <td>2.50 BNB</td>
+              <td>140.0 Gwei</td>
+              <td><strong>17,857,142</strong></td>
+              <td>2.5000 BNB</td>
+              <td>0.0000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499')">Verify Proof</button></td>
+            </tr><tr>
+              <td><code>ephem_0x11a1</code></td>
+              <td><span class="pill">OG_PASS</span></td>
+              <td><code>384042df8c54fb…</code></td>
+              <td>3.00 BNB</td>
+              <td>150.0 Gwei</td>
+              <td><strong>20,000,000</strong></td>
+              <td>2.8000 BNB</td>
+              <td>0.2000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d')">Verify Proof</button></td>
+            </tr><tr>
+              <td><code>ephem_0x66f6</code></td>
+              <td><span class="pill">PUBLIC_TIER</span></td>
+              <td><code>8a0a25a2ef6012…</code></td>
+              <td>1.50 BNB</td>
+              <td>90.0 Gwei</td>
+              <td><strong>0</strong></td>
+              <td>0.0000 BNB</td>
+              <td>1.5000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573')">Verify Proof</button></td>
+            </tr><tr>
+              <td><code>ephem_0x44d4</code></td>
+              <td><span class="pill">MEME_CLUB</span></td>
+              <td><code>a9d372864455d6…</code></td>
+              <td>4.00 BNB</td>
+              <td>160.0 Gwei</td>
+              <td><strong>20,000,000</strong></td>
+              <td>2.8000 BNB</td>
+              <td>1.2000 BNB</td>
+              <td><button class="btn-sm" onclick="loadVerifier('a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5')">Verify Proof</button></td>
+            </tr>
+    </tbody>
+  </table>
+
+  <h2>3. Live Browser-Side WebCrypto SHA-256 &amp; Merkle Proof Verifier</h2>
+  <div class="verifier">
+    <p style="margin-top:0;color:var(--muted);">Click <strong>Verify Proof</strong> on any row above to recompute both the salted <code>SHA-256</code> bid commitment and the full binary Merkle path to the signed root directly inside your browser using <code>crypto.subtle.digest</code>.</p>
+    <div id="verify-status" class="badge">Select a row above to verify...</div>
+    <pre id="verify-output">{}</pre>
+  </div>
+</div>
+
+<script>
+const RECEIPT_ROWS = [{"commitment_hash": "16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x22b2", "amount_bnb_wei": "5000000000000000000", "max_price_wei": "180000000000", "salt_hex": "salt_a1b2c3d4e5f60002", "leaf": {"bidder_ephemeral": "ephem_0x22b2", "nullifier": "6fc8b9463988d50a9cb7cff66ac1fc87c3bc3d5d94b03df8f49ee2cc612ad6bf", "commitment_hash": "16b601fe9a6bf58464db2e58344fb04e3296d331175f1489be42782367fa3a59", "tier": "OG_PASS", "allocated_tokens": 20000000, "clearing_price_wei": 140000000000, "paid_bnb_wei": 2800000000000000000, "refund_bnb_wei": 2200000000000000000}, "merkle_proof": [{"position": "right", "hash": "6e46df120a9514feaa441a071bd3b0b6d42ea1b6d7fb701405ee101d80747c2f"}, {"position": "right", "hash": "a48cf1814245dbea1b0e109030058922893f2089cc4b74c1b061ab7c97c07352"}, {"position": "right", "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}, {"commitment_hash": "24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x55e5", "amount_bnb_wei": "6000000000000000000", "max_price_wei": "140000000000", "salt_hex": "salt_a1b2c3d4e5f60005", "leaf": {"bidder_ephemeral": "ephem_0x55e5", "nullifier": "e338b74a33623115eab35b9e5d06a0e1ab11584447cfa2e47086000968eb388b", "commitment_hash": "24bfed75a4097ce3512e777e489a213e646414cd0ce24e128c6ae80c1b69769f", "tier": "PUBLIC_TIER", "allocated_tokens": 20000000, "clearing_price_wei": 140000000000, "paid_bnb_wei": 2800000000000000000, "refund_bnb_wei": 3200000000000000000}, "merkle_proof": [{"position": "left", "hash": "2c06d8595e43ff6582813c308ceed6041eef354b140cfd7563ed7049ecbd1f41"}, {"position": "right", "hash": "a48cf1814245dbea1b0e109030058922893f2089cc4b74c1b061ab7c97c07352"}, {"position": "right", "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}, {"commitment_hash": "25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x33c3", "amount_bnb_wei": "2500000000000000000", "max_price_wei": "140000000000", "salt_hex": "salt_a1b2c3d4e5f60003", "leaf": {"bidder_ephemeral": "ephem_0x33c3", "nullifier": "61959826d085359640554def82617015b8fa41632383588262c24212427d282f", "commitment_hash": "25ac3a6229dabb761fd2d8cb01d5459e12b5afb9e7ca549e86b3de8080af1499", "tier": "MEME_CLUB", "allocated_tokens": 17857142, "clearing_price_wei": 140000000000, "paid_bnb_wei": 2499999880000000000, "refund_bnb_wei": 120000000000}, "merkle_proof": [{"position": "right", "hash": "1435261d5ac895586a65b1b3d022dd919fae9ab830a427d14637358766049b19"}, {"position": "left", "hash": "092e92fbb2461c3a39f5e35ad26d1fe975d87cd35759c9ad2eb260e43b3a9668"}, {"position": "right", "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}, {"commitment_hash": "384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x11a1", "amount_bnb_wei": "3000000000000000000", "max_price_wei": "150000000000", "salt_hex": "salt_a1b2c3d4e5f60001", "leaf": {"bidder_ephemeral": "ephem_0x11a1", "nullifier": "ca1fd7175bc274f01eb1efb9beda44442cf74282564177f13f6d05eb3741134b", "commitment_hash": "384042df8c54fb22511697fa3937464a8bbba103d35e59d0b12e3144623e7d5d", "tier": "OG_PASS", "allocated_tokens": 20000000, "clearing_price_wei": 140000000000, "paid_bnb_wei": 2800000000000000000, "refund_bnb_wei": 200000000000000000}, "merkle_proof": [{"position": "left", "hash": "f171b735c8455ef0ea8abbdde78ac5f6f0d57923f748da5db1d01e6aa28214e9"}, {"position": "left", "hash": "092e92fbb2461c3a39f5e35ad26d1fe975d87cd35759c9ad2eb260e43b3a9668"}, {"position": "right", "hash": "cdc6ba4486fcbbe58cc6678e5f5c89cd195554909d4c497251d3e049e9806734"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}, {"commitment_hash": "8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x66f6", "amount_bnb_wei": "1500000000000000000", "max_price_wei": "90000000000", "salt_hex": "salt_a1b2c3d4e5f60006", "leaf": {"bidder_ephemeral": "ephem_0x66f6", "nullifier": "e32c5a0d934f0d49c015a42154d5c1e1dcea38f1d3ade2f2a699e180ddd14b0c", "commitment_hash": "8a0a25a2ef60125b9ed58d760f1a883faf2e2f3dc6735709bcceb60951ac4573", "tier": "PUBLIC_TIER", "allocated_tokens": 0, "clearing_price_wei": 140000000000, "paid_bnb_wei": 0, "refund_bnb_wei": 1500000000000000000}, "merkle_proof": [{"position": "right", "hash": "2c4d991bb214f198284d6b2c9ac5a4920e79951264d8850ddf63bb4a19e01e58"}, {"position": "right", "hash": "c4aa34bfccb33c5ca54f9145b25b6b5a643a084e8710fd826c641a57f990360e"}, {"position": "left", "hash": "62def9a604e128a16fd05cf3c01b7a0beebbf8cba25e5143974224e65fa86ed8"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}, {"commitment_hash": "a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5", "launch_id": "openfour-pepe-bnb-sim-001", "bidder_ephemeral": "ephem_0x44d4", "amount_bnb_wei": "4000000000000000000", "max_price_wei": "160000000000", "salt_hex": "salt_a1b2c3d4e5f60004", "leaf": {"bidder_ephemeral": "ephem_0x44d4", "nullifier": "f748b7bff4ffe3c103ab0888f5443320c37dd6eeac7b3fd06f7a2c5a4a81bb6d", "commitment_hash": "a9d372864455d66d9563d8fab3dae09d1db8555a55101472e6831b2d5260a7d5", "tier": "MEME_CLUB", "allocated_tokens": 20000000, "clearing_price_wei": 140000000000, "paid_bnb_wei": 2800000000000000000, "refund_bnb_wei": 1200000000000000000}, "merkle_proof": [{"position": "left", "hash": "e689a94ed97096923e8b6a882d67a2468a594fd851665b2b8fe6dbc3d7bb4838"}, {"position": "right", "hash": "c4aa34bfccb33c5ca54f9145b25b6b5a643a084e8710fd826c641a57f990360e"}, {"position": "left", "hash": "62def9a604e128a16fd05cf3c01b7a0beebbf8cba25e5143974224e65fa86ed8"}], "merkle_root": "401cebf74cf23c69c45aa63e236c13cab1fb372dbbc1e29845d185650687efbf"}];
+
+async function sha256Hex(str) {
+  const buf = new TextEncoder().encode(str);
+  const digest = await crypto.subtle.digest("SHA-256", buf);
+  return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function canonicalJson(obj) {
+  if (Array.isArray(obj)) return "[" + obj.map(canonicalJson).join(",") + "]";
+  if (obj !== null && typeof obj === "object") {
+    const keys = Object.keys(obj).sort();
+    return "{" + keys.map(k => JSON.stringify(k) + ":" + canonicalJson(obj[k])).join(",") + "}";
+  }
+  return JSON.stringify(obj);
+}
+
+async function loadVerifier(commitHash) {
+  const row = RECEIPT_ROWS.find(r => r.commitment_hash === commitHash);
+  const stEl = document.getElementById("verify-status");
+  const outEl = document.getElementById("verify-output");
+  if (!row) return;
+
+  const commitPayload = {
+    domain: "openfour-sealed-bid-v1",
+    launch_id: row.launch_id,
+    bidder_ephemeral: row.bidder_ephemeral.toLowerCase(),
+    amount_bnb_wei: String(row.amount_bnb_wei),
+    max_price_wei: String(row.max_price_wei),
+    salt_hex: row.salt_hex.toLowerCase()
+  };
+  const recomputedCommit = await sha256Hex(canonicalJson(commitPayload));
+  const commitMatch = recomputedCommit === row.commitment_hash;
+
+  let cur = await sha256Hex("openfour-merkle-leaf-v1:" + canonicalJson(row.leaf));
+  for (const step of row.merkle_proof) {
+    if (step.position === "right") {
+      cur = await sha256Hex("openfour-merkle-node-v1:" + cur + ":" + step.hash);
+    } else {
+      cur = await sha256Hex("openfour-merkle-node-v1:" + step.hash + ":" + cur);
+    }
+  }
+  const merkleMatch = cur === row.merkle_root;
+  const allOk = commitMatch && merkleMatch;
+
+  stEl.className = "badge " + (allOk ? "ok" : "bad");
+  stEl.textContent = allOk
+    ? "BROWSER WEBCRYPTO PASS: Commitment Preimage + Merkle Inclusion Proof Verified"
+    : "BROWSER WEBCRYPTO FAIL";
+  outEl.textContent = JSON.stringify({
+    bidder_ephemeral: row.bidder_ephemeral,
+    expected_commitment: row.commitment_hash,
+    recomputed_commitment: recomputedCommit,
+    commitment_match: commitMatch,
+    expected_merkle_root: row.merkle_root,
+    recomputed_merkle_root: cur,
+    merkle_proof_steps: row.merkle_proof.length,
+    merkle_match: merkleMatch
+  }, null, 2);
+}
+
+if (RECEIPT_ROWS.length > 0) {
+  loadVerifier(RECEIPT_ROWS[0].commitment_hash);
+}
+</script>
+</body>
+</html>
